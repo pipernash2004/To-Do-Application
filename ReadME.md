@@ -1,7 +1,7 @@
 # Full-Stack To-Do Application with JWT Authentication
 
 ## Overview
-A modern, full-stack web application featuring user authentication and todo management. Built with FastAPI (Python) backend and React TypeScript frontend, featuring JWT token-based authentication, protected routes, and a clean, professional UI inspired by GitHub and Notion's authentication flows.
+A modern, full-stack web application featuring user authentication and todo management. Built with FastAPI (Python) backend and React TypeScript frontend, featuring JWT token-based authentication, protected routes
 
 ## Recent Changes (November 6, 2025)
 - Initial project setup with FastAPI backend and React TypeScript frontend
@@ -92,10 +92,8 @@ A modern, full-stack web application featuring user authentication and todo mana
 ## Development
 
 ### Running the Application
-The application uses a single workflow that starts both backend and frontend:
-```bash
-bash start.sh
-```
+The application uses a npm run dev for frontend and univcorn:main--reload for backend
+
 
 This starts:
 - FastAPI backend on port 8000
@@ -109,10 +107,10 @@ Required environment variables (automatically set in Replit):
 - `ACCESS_TOKEN_EXPIRE_MINUTES`: Token expiration time (default: 30)
 
 ### Database
-- PostgreSQL database provided by Replit
+- Sqlite3 database provided by Replit
 - Tables: `users`, `todos`
 - Automatic table creation on startup
-- No migrations needed for initial setup
+
 
 ## API Endpoints
 
@@ -136,7 +134,7 @@ Required environment variables (automatically set in Replit):
 - RESTful API design patterns
 
 ## Technology Stack
-- **Backend**: Python 3.11, FastAPI, SQLAlchemy,  sqlite3
+- **Backend**: Python 3.12.1, FastAPI, SQLAlchemy,  sqlite3
 - **Frontend**: React 18, TypeScript, Vite, TailwindCSS
 - **Authentication**: JWT, bcrypt
 - **Database**: sqlite3
