@@ -12,9 +12,9 @@ class UserCreate(UserBase):
 class UserResponse(UserBase):
     id: int
     created_at: datetime
-    
+
     class Config:
-        from_attributes = True
+        orm_mode = True  # Correct option for SQLAlchemy models
 
 class Token(BaseModel):
     access_token: str
@@ -40,6 +40,6 @@ class TodoResponse(TodoBase):
     id: int
     created_at: datetime
     user_id: int
-    
+
     class Config:
-        from_attributes = True
+        orm_mode = True  # Correct option

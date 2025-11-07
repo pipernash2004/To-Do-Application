@@ -1,3 +1,12 @@
+/**
+ * Types used across the frontend application.  
+ * Defines interfaces for User, LoginCredentials, RegisterData, Todo, and AuthContextType.
+ * These types help ensure type safety and consistency when handling user authentication and todo management.
+ * used to make the backend and frontend communicate with each other
+ 
+ */
+
+
 export interface User {
   id: number;
   email: string;

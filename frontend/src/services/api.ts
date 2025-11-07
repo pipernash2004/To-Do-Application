@@ -1,11 +1,12 @@
 import axios from 'axios';
 import type { LoginCredentials, RegisterData, User, Todo, TodoCreate, TodoUpdate } from '../types';
 
+// getting the localhost Ip address of the backend
 const getApiUrl = () => {
   if (import.meta.env.PROD) {
     return '/api';
   }
-  if (typeof window !== 'undefined' && window.location.hostname.includes('replit')) {
+  if (typeof window !== 'undefined') {
     const protocol = window.location.protocol;
     const hostname = window.location.hostname;
     return `${protocol}//${hostname}:8000/api`;

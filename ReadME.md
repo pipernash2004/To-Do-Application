@@ -136,8 +136,8 @@ Required environment variables (automatically set in Replit):
 - RESTful API design patterns
 
 ## Technology Stack
-- **Backend**: Python 3.11, FastAPI, SQLAlchemy, PostgreSQL
+- **Backend**: Python 3.11, FastAPI, SQLAlchemy,  sqlite3
 - **Frontend**: React 18, TypeScript, Vite, TailwindCSS
 - **Authentication**: JWT, bcrypt
-- **Database**: PostgreSQL (Replit-managed)
+- **Database**: sqlite3
 - **Development**: Uvicorn (backend), Vite (frontend)

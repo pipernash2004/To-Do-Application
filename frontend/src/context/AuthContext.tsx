@@ -8,6 +8,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
   const [user, setUser] = useState<User | null>(null);
   const [loading, setLoading] = useState(true);
 
+  //  it checks the token when the app first loads and fetches the current user if a token is found.
+  // if the token is invalid or expires, it removes it from localStorage. and setting loading to false once the check is complete.
   useEffect(() => {
     const token = localStorage.getItem('token');
     if (token) {
