@@ -107,7 +107,7 @@ Required environment variables (automatically set in Replit):
 - `ACCESS_TOKEN_EXPIRE_MINUTES`: Token expiration time (default: 30)
 
 ### Database
-- Sqlite3 database provided by Replit
+- Sqlite3 database
 - Tables: `users`, `todos`
 - Automatic table creation on startup
 
