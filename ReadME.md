@@ -3,7 +3,7 @@
 ## Overview
 A modern, full-stack web application featuring user authentication and todo management. Built with FastAPI (Python) backend and React TypeScript frontend, featuring JWT token-based authentication, protected routes
 
-## Recent Changes (November 6, 2025)
+
 - Initial project setup with FastAPI backend and React TypeScript frontend
 - Implemented JWT authentication system with secure password hashing
 - Created user registration and login endpoints
