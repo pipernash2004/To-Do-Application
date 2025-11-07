@@ -1,33 +1,36 @@
-# Python
+# -----------------------------
+# Python / Backend
+# -----------------------------
 __pycache__/
+*.pyc
 venv/
+env/
+.env
+*.log
 
-# Node
+# -----------------------------
+# Node / Frontend
+# -----------------------------
 node_modules/
+build/
+dist/
+frontend/dist/
+frontend/.vite/
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
+# -----------------------------
 # IDEs
+# -----------------------------
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS
+# -----------------------------
+# OS files
+# -----------------------------
 .DS_Store
 Thumbs.db
-
-# Frontend build
-frontend/dist/
-frontend/.vite/
-
-# Environment
-.env
-.env.local
-.env.*.local
-
-# Logs
-logs/
-*.log
